@@ -1,0 +1,16 @@
+en:
+  theme_metadata:
+    description: "Shows a larger emoji preview with a readable label when hovering over emojis."
+  fallback_description: "Emoji"
+  description_overrides:
+    thumbs_up: "Thumbs up"
+    thumbs_down: "Thumbs down"
+    hundred_points: "Hundred points"
+    input_numbers: "Input numbers"
+    pool_8_ball: "Pool 8 ball"
+  skin_tones:
+    light: "light skin tone"
+    medium_light: "medium-light skin tone"
+    medium: "medium skin tone"
+    medium_dark: "medium-dark skin tone"
+    dark: "dark skin tone"
